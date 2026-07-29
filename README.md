@@ -1,3 +1,4 @@
 - 👋 Hello! I'm Hari
 - ✏️ I'm a student developer
 - ✉️ You can DM me on discord ```._euph_.```
+- 🎵 I love playing osu and listening to music.
