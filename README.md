@@ -1,3 +1,3 @@
 - 👋 Hello! I'm Hari
 - ✏️ I'm a student developer
-- ✉️ You can DM me on discord ```.\_euph\_.```
+- ✉️ You can DM me on discord ```._euph_.```
