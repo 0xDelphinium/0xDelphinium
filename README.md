@@ -1,4 +1,4 @@
-- 👋 Hello! I'm Hari
-- ✏️ I'm a student developer
-- ✉️ You can reach me via my verified mail
+- 👋 Hello! I'm Hari.
+- ✏️ I'm a student developer.
+- ✉️ You can reach me via my verified mail.
 - 🎵 I love playing osu and listening to music.
